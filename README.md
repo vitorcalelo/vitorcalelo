@@ -15,9 +15,3 @@ Atualmente, estou me aprofundando em **Engenharia de Dados**, focado em entender
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-calelo)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vitor.rcalelo@gmail.com)
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vitorcalelo&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=vitorcalelo&layout=compact&theme=tokyonight)
